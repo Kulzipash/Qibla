@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Политика конфиденциальности — Qibla</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6;margin:0;background:#fff;color:#111}
+    main{max-width:900px;margin:0 auto;padding:24px}
+    h1,h2,h3{line-height:1.25}
+    .muted{color:#555}
+    .box{border:1px solid #e5e5e5;border-radius:12px;padding:16px;margin:16px 0}
+    ul{padding-left:20px}
+    a{color:inherit}
+    hr{border:0;border-top:1px solid #eee;margin:24px 0}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Политика конфиденциальности — Qibla</h1>
+  <p class="muted">Дата вступления в силу: <strong>19 декабря 2025</strong></p>
+
+  <div class="box">
+    <p><strong>Кратко:</strong> приложение Qibla помогает определить направление Киблы и может использовать датчики устройства (компас/акселерометр), геолокацию (при разрешении) и доступ к интернету для загрузки карт/обновлений. Мы не продаём ваши персональные данные.</p>
+  </div>
+
+  <h2>1. Кто мы</h2>
+  <p>Настоящая Политика конфиденциальности описывает, как приложение <strong>Qibla</strong> («Приложение») обрабатывает данные. Владелец/разработчик: <strong>Barakat GameStudio</strong> («мы», «наш»).</p>
+
+  <h2>2. Какие данные мы можем обрабатывать</h2>
+
+  <h3>2.1 Геолокация</h3>
+  <ul>
+    <li><strong>Точная или приблизительная геолокация</strong> — используется для определения направления Киблы и (при наличии) отображения информации на карте.</li>
+    <li>Геолокация запрашивается <strong>только с вашего разрешения</strong>. Вы можете запретить доступ в настройках устройства.</li>
+  </ul>
+
+  <h3>2.2 Данные датчиков устройства</h3>
+  <ul>
+    <li>Показания компаса/акселерометра/гироскопа — используются для корректного отображения направления.</li>
+    <li>Эти данные обрабатываются локально на устройстве.</li>
+  </ul>
+
+  <h3>2.3 Технические данные</h3>
+  <ul>
+    <li>Данные о устройстве и приложении (версия ОС, модель устройства, версия приложения, язык, часовой пояс), а также сведения об ошибках/сбоях.</li>
+    <li>Нужны для диагностики, повышения стабильности и безопасности.</li>
+  </ul>
+
+  <h3>2.4 Данные, которые вы вводите</h3>
+  <ul>
+    <li>Если в Приложении есть настройки (например, выбор метода/параметров), эти значения могут храниться локально на устройстве.</li>
+  </ul>
+
+  <h2>3. Как мы используем данные</h2>
+  <ul>
+    <li>Определение направления Киблы и корректная работа функций Приложения.</li>
+    <li>Улучшение качества, исправление ошибок, обеспечение безопасности.</li>
+    <li>Отображение карт/данных из сети (если такие функции используются).</li>
+  </ul>
+
+  <h2>4. Правовые основания</h2>
+  <ul>
+    <li><strong>Согласие</strong> — для доступа к геолокации (через разрешения Android/iOS).</li>
+    <li><strong>Законный интерес</strong> — для технической диагностики и улучшения работы Приложения (в пределах разумного).</li>
+  </ul>
+
+  <h2>5. Передача данных третьим лицам</h2>
+  <p>Мы можем использовать сторонние сервисы, которые помогают поддерживать работу Приложения. Такие сервисы могут получать ограниченные технические данные (например, отчёты о сбоях или идентификаторы рекламы, если включена реклама).</p>
+
+  <div class="box">
+    <p><strong>Возможные категории сторонних сервисов:</strong></p>
+    <ul>
+      <li>платформенные сервисы (например, Google Play Services);</li>
+      <li>аналитика (если подключена);</li>
+      <li>краш-репорты/диагностика (если подключены);</li>
+      <li>рекламные сети (только если в Приложении есть реклама).</li>
+    </ul>
+    <p class="muted">Если вы хотите — вставьте сюда точный список SDK (например: Firebase Analytics, Crashlytics, AdMob) или оставьте общий вариант.</p>
+  </div>
+
+  <h2>6. Реклама и идентификаторы</h2>
+  <p>Если в Приложении используется реклама, рекламные партнёры могут использовать идентификаторы устройства (например, рекламный ID) для показа и измерения рекламы в соответствии со своими политиками. Если рекламы нет — этот пункт можно удалить.</p>
+
+  <h2>7. Хранение данных</h2>
+  <ul>
+    <li>Настройки и локальные данные хранятся на вашем устройстве до удаления Приложения или очистки данных.</li>
+    <li>Технические отчёты (если используются) могут храниться у провайдера диагностики ограниченный период, необходимый для анализа сбоев.</li>
+  </ul>
+
+  <h2>8. Безопасность</h2>
+  <p>Мы принимаем разумные меры для защиты данных. Однако ни один способ передачи или хранения данных не является на 100% безопасным.</p>
+
+  <h2>9. Ваши права и управление разрешениями</h2>
+  <ul>
+    <li>Вы можете включать/выключать доступ к геолокации в настройках устройства.</li>
+    <li>Вы можете удалить Приложение, чтобы удалить локальные данные на устройстве.</li>
+    <li>Если применимо по вашему законодательству, вы можете запросить доступ/исправление/удаление данных, которыми мы управляем.</li>
+  </ul>
+
+  <h2>10. Дети</h2>
+  <p>Приложение не предназначено для детей младше возраста, установленного местным законодательством, без согласия родителей/опекунов. Мы сознательно не собираем данные детей.</p>
+
+  <h2>11. Международная передача</h2>
+  <p>Если используются сторонние сервисы, данные могут обрабатываться на серверах в других странах. В таком случае применяются меры защиты, предусмотренные поставщиками услуг.</p>
+
+  <h2>12. Изменения политики</h2>
+  <p>Мы можем обновлять эту Политику. Новая версия вступает в силу с даты публикации в этой странице/в описании Приложения.</p>
+
+  <h2>13. Контакты</h2>
+  <p>Если у вас есть вопросы о конфиденциальности, свяжитесь с нами:</p>
+  <ul>
+    <li>Email: <a href="mailto:barakat.gamestudio@gmail.com">barakat.gamestudio@gmail.com</a></li>
+  </ul>
+
+  <hr />
+
+  <h1>Privacy Policy — Qibla</h1>
+  <p class="muted">Effective date: <strong>December 19, 2025</strong></p>
+
+  <div class="box">
+    <p><strong>In short:</strong> Qibla helps you find the Qibla direction and may use device sensors (compass/accelerometer), location (with permission), and internet access to load maps/updates. We do not sell your personal data.</p>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>This Privacy Policy explains how the <strong>Qibla</strong> app (“App”) processes data. Owner/Developer: <strong>Barakat GameStudio</strong> (“we”, “our”).</p>
+
+  <h2>2. Data we may process</h2>
+
+  <h3>2.1 Location</h3>
+  <ul>
+    <li><strong>Precise or approximate location</strong> may be used to calculate Qibla direction and (if available) show map-based info.</li>
+    <li>Location is requested <strong>only with your permission</strong>. You can deny access in your device settings.</li>
+  </ul>
+
+  <h3>2.2 Device sensors</h3>
+  <ul>
+    <li>Compass/accelerometer/gyroscope readings are used to display direction properly.</li>
+    <li>These readings are processed locally on your device.</li>
+  </ul>
+
+  <h3>2.3 Technical data</h3>
+  <ul>
+    <li>Device/app data (OS version, device model, app version, language, timezone) and crash/diagnostic information.</li>
+    <li>Used to improve stability, security, and performance.</li>
+  </ul>
+
+  <h3>2.4 Data you provide</h3>
+  <ul>
+    <li>If the App includes settings (e.g., method/options), such values may be stored locally on your device.</li>
+  </ul>
+
+  <h2>3. How we use data</h2>
+  <ul>
+    <li>Provide core functionality (Qibla direction) and ensure proper operation.</li>
+    <li>Fix bugs, improve quality, and maintain security.</li>
+    <li>Load maps/network data where applicable.</li>
+  </ul>
+
+  <h2>4. Legal bases</h2>
+  <ul>
+    <li><strong>Consent</strong> for location access (via Android/iOS permissions).</li>
+    <li><strong>Legitimate interests</strong> for technical diagnostics and app improvements (as applicable).</li>
+  </ul>
+
+  <h2>5. Sharing with third parties</h2>
+  <p>We may use third-party services that help operate the App. These services may receive limited technical data (e.g., crash reports or advertising identifiers if ads are enabled).</p>
+
+  <div class="box">
+    <p><strong>Possible categories of third-party services:</strong></p>
+    <ul>
+      <li>platform services (e.g., Google Play Services);</li>
+      <li>analytics (if enabled);</li>
+      <li>crash reporting/diagnostics (if enabled);</li>
+      <li>ad networks (only if the App shows ads).</li>
+    </ul>
+    <p class="muted">You can replace this section with the exact SDK list (e.g., Firebase Analytics, Crashlytics, AdMob), or keep the generic wording.</p>
+  </div>
+
+  <h2>6. Ads & identifiers</h2>
+  <p>If the App uses advertising, ad partners may use device identifiers (such as Advertising ID) to deliver and measure ads under their own policies. If the App has no ads, you may remove this section.</p>
+
+  <h2>7. Data retention</h2>
+  <ul>
+    <li>Local settings/data remain on your device until you uninstall the App or clear its data.</li>
+    <li>Technical reports (if used) may be stored by the diagnostic provider for a limited time needed for troubleshooting.</li>
+  </ul>
+
+  <h2>8. Security</h2>
+  <p>We take reasonable measures to protect data, but no transmission or storage method is 100% secure.</p>
+
+  <h2>9. Your choices & rights</h2>
+  <ul>
+    <li>You can enable/disable location permission in device settings.</li>
+    <li>You can uninstall the App to remove locally stored data.</li>
+    <li>Where required by law, you may request access/correction/deletion of data we control.</li>
+  </ul>
+
+  <h2>10. Children</h2>
+  <p>The App is not intended for children under the age required by local law without parental/guardian consent. We do not knowingly collect children’s personal data.</p>
+
+  <h2>11. International transfers</h2>
+  <p>If third-party services are used, data may be processed on servers in other countries. In such cases, safeguards provided by those services may apply.</p>
+
+  <h2>12. Changes</h2>
+  <p>We may update this Policy. The updated version becomes effective when published on this page and/or in the App listing.</p>
+
+  <h2>13. Contact</h2>
+  <ul>
+    <li>Email: <a href="mailto:barakat.gamestudio@gmail.com">barakat.gamestudio@gmail.com</a></li>
+  </ul>
+
+</main>
+</body>
+</html>
